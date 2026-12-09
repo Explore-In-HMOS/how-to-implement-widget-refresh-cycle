@@ -1,0 +1,48 @@
+{
+  "string": [
+    {
+      "name": "module_desc",
+      "value": "module description"
+    },
+    {
+      "name": "EntryAbility_desc",
+      "value": "description"
+    },
+    {
+      "name": "EntryAbility_label",
+      "value": "Widget Refresh Cycle"
+    },
+    {
+      "name": "EntryFormAbility_desc",
+      "value": "Widget refresh cycle form"
+    },
+    {
+      "name": "EntryFormAbility_label",
+      "value": "Widget Refresh Cycle"
+    },
+    {
+      "name": "widget_desc",
+      "value": "Demonstrates arming and maintaining widget refresh cycles."
+    },
+    {
+      "name": "widget_display_name",
+      "value": "Refresh Cycle"
+    },
+    {
+      "name": "index_title",
+      "value": "Widget Refresh Cycle"
+    },
+    {
+      "name": "index_desc",
+      "value": "The widget arms a 5-minute refresh with setFormNextRefreshTime and also enables updateDuration in form_config.json. Every onUpdateForm call re-arms the next cycle."
+    },
+    {
+      "name": "refresh_all",
+      "value": "Refresh all forms now"
+    },
+    {
+      "name": "arm_all",
+      "value": "Arm next refresh (5 min)"
+    }
+  ]
+}
